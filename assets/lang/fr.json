@@ -86,7 +86,9 @@
     "fruits": "FRUITS ET LÉGUMES",
     "fruits_desc": "Découvre les fruits et les légumes !",
     "numbers": "NOMBRES",
-    "numbers_desc": "Apprends les nombres et leur prononciation."
+    "numbers_desc": "Apprends les nombres et leur prononciation.",
+    "clock": "L'HEURE",
+    "clock_desc": "Apprends à lire l'heure !"
   },
   "learn": "Apprendre",
   "learning": "Apprendre devient facile",
@@ -142,6 +144,10 @@
     "Occupations": {
       "name": "Métiers",
       "desc": "Découvre différents métiers"
+    },
+    "Clock": {
+      "name": "L'heure",
+      "desc": "Apprends à lire l'heure"
     }
   },
   "nav": {
@@ -193,7 +199,8 @@
     "occupations": "Métiers",
     "seasons": "Les saisons",
     "shapes": "Formes",
-    "solar": "Système solaire"
+    "solar": "Système solaire",
+    "clock": "L'heure"
   },
   "words": {
     "animals": {
@@ -506,5 +513,52 @@
     "won": "Tu as gagné !",
     "great_job": "🎉 Bravo ! 🎉",
     "play_again": "Rejouer"
+  },
+  "clock": {
+    "tab_learn": "Apprendre",
+    "tab_quiz": "Quelle heure est-il ?",
+    "tab_set": "Règle l'horloge",
+    "level_easy": "Facile",
+    "level_medium": "Moyen",
+    "level_hard": "Difficile",
+    "drag_hint": "Fais glisser la grande aiguille rouge pour changer l'heure",
+    "hour_hand": "Petite aiguille = heures",
+    "minute_hand": "Grande aiguille = minutes",
+    "hour_back": "Heure précédente",
+    "hour_forward": "Heure suivante",
+    "now": "Maintenant",
+    "score": "Score : {score} / {total}",
+    "stars": "Étoiles : {score} ⭐",
+    "set_prompt": "Règle l'horloge sur :",
+    "check": "Vérifier",
+    "try_again": "Essaie encore !",
+    "hour": {
+      "1": "une heure",
+      "2": "deux heures",
+      "3": "trois heures",
+      "4": "quatre heures",
+      "5": "cinq heures",
+      "6": "six heures",
+      "7": "sept heures",
+      "8": "huit heures",
+      "9": "neuf heures",
+      "10": "dix heures",
+      "11": "onze heures",
+      "12": "douze heures"
+    },
+    "phrase": {
+      "m0": "{h}",
+      "m5": "{h} cinq",
+      "m10": "{h} dix",
+      "m15": "{h} et quart",
+      "m20": "{h} vingt",
+      "m25": "{h} vingt-cinq",
+      "m30": "{h} et demie",
+      "m35": "{next} moins vingt-cinq",
+      "m40": "{next} moins vingt",
+      "m45": "{next} moins le quart",
+      "m50": "{next} moins dix",
+      "m55": "{next} moins cinq"
+    }
   }
 }

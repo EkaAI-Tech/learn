@@ -19,7 +19,7 @@ class MyHomePage extends StatefulWidget {
 }
 
 class _MyHomePageState extends State<MyHomePage> {
-  final List<bool> _isImageClicked = List.generate(8, (index) => false);
+  final List<bool> _isImageClicked = List.generate(9, (index) => false);
 
   @override
   Widget build(BuildContext context) {
@@ -139,6 +139,17 @@ class _MyHomePageState extends State<MyHomePage> {
                     'home.fruits_desc'.tr(),
                 route: AllRoutesConstant.fruitRoute,
                 index: 6,
+              ),
+              const SizedBox(
+                height: ConstantDimensions.heightMedium,
+              ),
+              categoryCard(
+                context: context,
+                title: 'home.clock'.tr(),
+                image: 'assets/images/clock_cover.jpg',
+                shortDescription: 'home.clock_desc'.tr(),
+                route: AllRoutesConstant.clockRoute,
+                index: 8,
               ),
             ],
           ),

@@ -86,7 +86,9 @@
     "fruits": "FRUTAS Y VERDURAS",
     "fruits_desc": "¡Descubre las frutas y las verduras!",
     "numbers": "NÚMEROS",
-    "numbers_desc": "Aprende los números y su pronunciación."
+    "numbers_desc": "Aprende los números y su pronunciación.",
+    "clock": "EL RELOJ",
+    "clock_desc": "¡Aprende a leer el reloj!"
   },
   "learn": "Aprender",
   "learning": "Aprender es fácil",
@@ -142,6 +144,10 @@
     "Occupations": {
       "name": "Profesiones",
       "desc": "Aprende sobre distintas profesiones"
+    },
+    "Clock": {
+      "name": "El reloj",
+      "desc": "Aprende a leer la hora"
     }
   },
   "nav": {
@@ -193,7 +199,8 @@
     "occupations": "Profesiones",
     "seasons": "Las estaciones",
     "shapes": "Formas",
-    "solar": "Sistema solar"
+    "solar": "Sistema solar",
+    "clock": "El reloj"
   },
   "words": {
     "animals": {
@@ -506,5 +513,52 @@
     "won": "¡Ganaste!",
     "great_job": "🎉 ¡Buen trabajo! 🎉",
     "play_again": "Jugar otra vez"
+  },
+  "clock": {
+    "tab_learn": "Aprender",
+    "tab_quiz": "¿Qué hora es?",
+    "tab_set": "Pon el reloj",
+    "level_easy": "Fácil",
+    "level_medium": "Medio",
+    "level_hard": "Difícil",
+    "drag_hint": "Arrastra la aguja roja larga para cambiar la hora",
+    "hour_hand": "Aguja corta = horas",
+    "minute_hand": "Aguja larga = minutos",
+    "hour_back": "Hora anterior",
+    "hour_forward": "Hora siguiente",
+    "now": "Ahora",
+    "score": "Puntos: {score} / {total}",
+    "stars": "Estrellas: {score} ⭐",
+    "set_prompt": "Pon el reloj en:",
+    "check": "Comprobar",
+    "try_again": "¡Inténtalo otra vez!",
+    "hour": {
+      "1": "la una",
+      "2": "las dos",
+      "3": "las tres",
+      "4": "las cuatro",
+      "5": "las cinco",
+      "6": "las seis",
+      "7": "las siete",
+      "8": "las ocho",
+      "9": "las nueve",
+      "10": "las diez",
+      "11": "las once",
+      "12": "las doce"
+    },
+    "phrase": {
+      "m0": "{h} en punto",
+      "m5": "{h} y cinco",
+      "m10": "{h} y diez",
+      "m15": "{h} y cuarto",
+      "m20": "{h} y veinte",
+      "m25": "{h} y veinticinco",
+      "m30": "{h} y media",
+      "m35": "{next} menos veinticinco",
+      "m40": "{next} menos veinte",
+      "m45": "{next} menos cuarto",
+      "m50": "{next} menos diez",
+      "m55": "{next} menos cinco"
+    }
   }
 }

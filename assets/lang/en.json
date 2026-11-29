@@ -86,7 +86,9 @@
     "fruits": "FRUITS & VEGETABLES",
     "fruits_desc": "Explore and learn about Fruits and Vegetables!",
     "numbers": "NUMBERS",
-    "numbers_desc": "Learn numbers and their pronunciations."
+    "numbers_desc": "Learn numbers and their pronunciations.",
+    "clock": "CLOCK",
+    "clock_desc": "Learn to read the clock!"
   },
   "learn": "Learn",
   "learning": "Learning Made Easy",
@@ -142,6 +144,10 @@
     "Occupations": {
       "name": "Occupations",
       "desc": "Learn about different occupations"
+    },
+    "Clock": {
+      "name": "Clock",
+      "desc": "Learn to tell the time"
     }
   },
   "nav": {
@@ -193,7 +199,8 @@
     "occupations": "Occupations",
     "seasons": "Seasons Serenade",
     "shapes": "Shapes",
-    "solar": "Solar System"
+    "solar": "Solar System",
+    "clock": "Clock"
   },
   "explore": {
     "drawing_desc": "Drawing Board for Artist Kids!"
@@ -204,5 +211,52 @@
     "won": "You Won!",
     "great_job": "🎉 Great Job! 🎉",
     "play_again": "Play Again"
+  },
+  "clock": {
+    "tab_learn": "Learn",
+    "tab_quiz": "What time is it?",
+    "tab_set": "Set the clock",
+    "level_easy": "Easy",
+    "level_medium": "Medium",
+    "level_hard": "Hard",
+    "drag_hint": "Drag the long red hand to change the time",
+    "hour_hand": "Short hand = hours",
+    "minute_hand": "Long hand = minutes",
+    "hour_back": "Previous hour",
+    "hour_forward": "Next hour",
+    "now": "Now",
+    "score": "Score: {score} / {total}",
+    "stars": "Stars: {score} ⭐",
+    "set_prompt": "Make the clock show:",
+    "check": "Check",
+    "try_again": "Try again!",
+    "hour": {
+      "1": "1",
+      "2": "2",
+      "3": "3",
+      "4": "4",
+      "5": "5",
+      "6": "6",
+      "7": "7",
+      "8": "8",
+      "9": "9",
+      "10": "10",
+      "11": "11",
+      "12": "12"
+    },
+    "phrase": {
+      "m0": "{h} o'clock",
+      "m5": "5 past {h}",
+      "m10": "10 past {h}",
+      "m15": "quarter past {h}",
+      "m20": "20 past {h}",
+      "m25": "25 past {h}",
+      "m30": "half past {h}",
+      "m35": "25 to {next}",
+      "m40": "20 to {next}",
+      "m45": "quarter to {next}",
+      "m50": "10 to {next}",
+      "m55": "5 to {next}"
+    }
   }
 }
