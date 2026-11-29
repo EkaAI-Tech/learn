@@ -29,6 +29,7 @@ import '../pages/modules/flowers.dart';
 import '../pages/modules/seasons.dart';
 import '../pages/modules/occupation.dart';
 import '../pages/modules/numbers.dart';
+import '../pages/modules/clock.dart';
 
 class AppConstants {
   static List<Planet> planets = [
@@ -301,6 +302,14 @@ class AppConstants {
       route: MaterialPageRoute(builder: (context) => OccupationPage()),
       routeName: AllRoutesConstant.occupationRoute,
       backgroundColor: const Color.fromARGB(193, 100, 149, 237),
+    ),
+    Module(
+      name: 'Clock',
+      description: 'Learn to tell the time',
+      thumbnailPath: 'assets/images/clock_cover.jpg',
+      route: MaterialPageRoute(builder: (context) => const ClockPage()),
+      routeName: AllRoutesConstant.clockRoute,
+      backgroundColor: const Color.fromARGB(193, 255, 138, 101),
     ),
   ];
 

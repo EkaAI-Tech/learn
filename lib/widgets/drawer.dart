@@ -132,6 +132,14 @@ class MyDrawer extends StatelessWidget {
                   context: context,
                 ),
                 _buildListTile(
+                  icon: Icons.access_time,
+                  title: 'titles.clock'.tr(),
+                  onTap: () {
+                    Navigator.pushNamed(context, AllRoutesConstant.clockRoute);
+                  },
+                  context: context,
+                ),
+                _buildListTile(
                   icon: Icons.edit,
                   title: 'titles.drawing'.tr(),
                   onTap: () {

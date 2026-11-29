@@ -19,6 +19,7 @@ import 'package:learn/pages/modules/seasons.dart';
 import 'package:learn/pages/modules/shapes.dart';
 import 'package:learn/utils/route/page_transtion.dart';
 import 'package:learn/utils/route/route_constant.dart';
+import 'package:learn/pages/modules/clock.dart';
 
 class Routers {
   static Route<dynamic> generateRoute(RouteSettings settings) {
@@ -57,6 +58,8 @@ class Routers {
         return slidePageRoute(const DrawingBoardPage());
       case AllRoutesConstant.landingRoute:
         return slidePageRoute(const LandingPage());
+      case AllRoutesConstant.clockRoute:
+        return slidePageRoute(const ClockPage());
 
       default:
         return MaterialPageRoute(
