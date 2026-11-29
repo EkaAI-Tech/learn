@@ -836,6 +836,95 @@ class AppConstants {
     'cinco', 'seis', 'siete', 'ocho', 'nueve',
   ]);
 
+  /// Builds alphabet cards from rows of: letter, word, picture, spoken letter (optional),
+  /// reusing the colours of the English A-Z cards.
+  static List<ItemData> _letters(List<List<String>> rows) => [
+        for (var i = 0; i < rows.length; i++)
+          ItemData(
+            title: rows[i][0],
+            description: rows[i][1],
+            iconAsset: rows[i][2],
+            speakAs: rows[i].length > 3 ? rows[i][3] : null,
+            backgroundColor:
+                alphabetItems[i % alphabetItems.length].backgroundColor,
+          ),
+      ];
+
+  /// French alphabet A-Z with French example words.
+  static final List<ItemData> frenchAlphabetItems = _letters(const [
+    ['A', 'ananas', 'assets/fruitsVeges/pineapple.svg'],
+    ['B', 'banane', 'assets/fruitsVeges/banana.svg'],
+    ['C', 'chat', 'assets/images/alphabet/cat.svg'],
+    ['D', 'dent', 'assets/images/body/Teeth.svg'],
+    ['E', 'éléphant', 'assets/images/alphabet/elephant.svg'],
+    ['F', 'fraise', 'assets/fruitsVeges/strawberry.svg'],
+    ['G', 'girafe', 'assets/images/animal/giraffe.svg'],
+    ['H', 'hibou', 'assets/images/birds/Owl.svg'],
+    ['I', 'ingénieur', 'assets/occupations/engineer.svg'],
+    ['J', 'joker', 'assets/images/alphabet/joker.svg'],
+    ['K', 'kangourou', 'assets/images/animal/kangaroo.svg'],
+    ['L', 'lion', 'assets/images/alphabet/lion.svg'],
+    ['M', 'mouton', 'assets/images/animal/sheep.svg'],
+    ['N', 'nid', 'assets/images/alphabet/nest.svg'],
+    ['O', 'oie', 'assets/images/birds/Goose.svg'],
+    ['P', 'perroquet', 'assets/images/alphabet/parrot.svg'],
+    ['Q', 'quille', 'assets/images/alphabet/quille.svg'],
+    ['R', 'renard', 'assets/images/animal/fox.svg'],
+    ['S', 'serpent', 'assets/images/animal/snake.svg'],
+    ['T', 'tigre', 'assets/images/animal/tiger.svg'],
+    ['U', 'usine', 'assets/images/alphabet/usine.svg'],
+    ['V', 'vache', 'assets/images/animal/cow.svg'],
+    ['W', 'wagon', 'assets/images/alphabet/wagon.svg'],
+    ['X', 'xylophone', 'assets/images/alphabet/xylophone.svg'],
+    ['Y', 'yo-yo', 'assets/images/alphabet/yoyo.svg', 'i grec'],
+    ['Z', 'zèbre', 'assets/images/animal/zebra.svg'],
+  ]);
+
+  /// Spanish alphabet A-Z (with Ñ) with Spanish example words.
+  static final List<ItemData> spanishAlphabetItems = _letters(const [
+    ['A', 'águila', 'assets/images/birds/Eagle.svg'],
+    ['B', 'búho', 'assets/images/birds/Owl.svg'],
+    ['C', 'caballo', 'assets/images/animal/horse.svg'],
+    ['D', 'dedos', 'assets/images/body/Fingers.svg'],
+    ['E', 'elefante', 'assets/images/alphabet/elephant.svg'],
+    ['F', 'fresa', 'assets/fruitsVeges/strawberry.svg'],
+    ['G', 'gato', 'assets/images/alphabet/cat.svg'],
+    ['H', 'helado', 'assets/images/alphabet/icecream.svg'],
+    ['I', 'ingeniero', 'assets/occupations/engineer.svg'],
+    ['J', 'jirafa', 'assets/images/animal/giraffe.svg'],
+    ['K', 'kiwi', 'assets/fruitsVeges/kiwi.svg'],
+    ['L', 'león', 'assets/images/alphabet/lion.svg'],
+    ['M', 'mono', 'assets/images/animal/monkey.svg'],
+    ['N', 'naranja', 'assets/fruitsVeges/orange.svg'],
+    ['Ñ', 'ñu', 'assets/images/alphabet/nu.svg'],
+    ['O', 'oso', 'assets/images/animal/bear.svg'],
+    ['P', 'pato', 'assets/images/birds/Duck.svg'],
+    ['Q', 'queso', 'assets/images/alphabet/queso.svg'],
+    ['R', 'rosa', 'assets/images/flowers/rose.svg'],
+    ['S', 'serpiente', 'assets/images/animal/snake.svg'],
+    ['T', 'tigre', 'assets/images/animal/tiger.svg'],
+    ['U', 'uvas', 'assets/fruitsVeges/grapes.svg'],
+    ['V', 'vaca', 'assets/images/animal/cow.svg'],
+    ['W', 'wafle', 'assets/images/alphabet/wafle.svg'],
+    ['X', 'xilófono', 'assets/images/alphabet/xylophone.svg'],
+    ['Y', 'yoyó', 'assets/images/alphabet/yoyo.svg', 'i griega'],
+    ['Z', 'zorro', 'assets/images/animal/fox.svg'],
+  ]);
+
+  /// Alphabet cards for a language code (en, ar, fr, es).
+  static List<ItemData> alphabetFor(String code) {
+    switch (code) {
+      case 'ar':
+        return arabicAlphabetItems;
+      case 'fr':
+        return frenchAlphabetItems;
+      case 'es':
+        return spanishAlphabetItems;
+      default:
+        return alphabetItems;
+    }
+  }
+
   /// Number cards for a language code (en, ar, fr, es).
   static List<ItemData> numberItemsFor(String code) {
     switch (code) {
