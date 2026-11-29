@@ -37,20 +37,17 @@ body:
       multiple: true
       options:
         - Android
-        - iPhone
+        - iOS
+        - Web
         - Linux
-        - Chrome
         - Windows
+        - macOS
   - type: checkboxes
     id: terms
     attributes:
-      label: Record
+      label: Confirmation
       options:
         - label: "I have read the Contributing Guidelines"
           required: true
-        - label: "I'm a GSSOC'24 contributor"
-          required: False
-        - label: "I'm a VSoC'24 contributor"
-          required: False
         - label: "I have starred the repository"
-          required: true
+          required: false

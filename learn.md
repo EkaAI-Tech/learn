@@ -14,35 +14,31 @@
 
 ## What is the repo all about?
 
-Learn is a simple learning app built using Flutter for kids. This app is designed to provide an engaging learning experience for children, covering a wide range of topics including:
-
-- *A-Z Alphabets* with examples and pronunciation.
-- *Animals* and their pronunciation along with their voices.
-- *Body parts* and their pronunciation with short information on various topics.
-- More exciting features are planned for future updates, such as birds and their voices, information on the solar system, knowledge of shapes, and much more!
+Learn is an open-source, offline-first learning app built using Flutter for kids. It provides an engaging learning experience for children across interactive modules, audio pronunciation, quizzes, a drawing board and multi-language support (**English**, **العربية (Arabic, RTL)**, **Français**, and **Español**).
 
 ## What is the solution trying to solve?
 
-For children aged 2-5 years old, the app addresses the need for basic knowledge of their surroundings. Teachers often have to search for images and information individually, but this app provides a single, comprehensive resource where all images and categories are available in one place. Categories include:
+For children aged 2–5 years old, the app addresses the need for foundational knowledge of their surroundings in a single ad-free, offline resource. Topics and modules include:
 
-- A-Z
-- Birds
-- Body parts
-- Shapes
-- Solar system
-- Animals
+- **A–Z Alphabets** (with Arabic alphabet support in Arabic mode)
+- **Numbers** (`0–9`, with Arabic-Indic numerals in Arabic mode)
+- **Animals** & **Birds** (with real sounds and quizzes)
+- **Body Parts**, **Occupations**, & **Solar System** (with descriptions and quizzes)
+- **Colours**, **Flowers** (with quiz), **Fruits & Vegetables**, & **Seasons**
+- **Shapes** (interactive game) & **General Quiz**
+- **Drawing Board** & **Favorites**
 
-In addition to learning, the app offers quizzes and a speaking feature to help children learn how to pronounce various objects.
+In addition to learning cards, the app offers spoken text-to-speech pronunciation, sound playback, interactive quizzes and light/dark themes.
 
 ## Contributing Guidelines 📄
 
-This documentation contains a set of guidelines to help you during the contribution process. We are happy to welcome all contributions from anyone willing to improve or add new scripts to this project. Thank you for helping out, and remember, no contribution is too small.
+This documentation contains a set of guidelines to help you during the contribution process. We welcome contributions from anyone looking to improve features, fix bugs, add translations or enhance documentation. Thank you for helping out and remember, no contribution is too small.
 
-Please note that we have a [Code of Conduct](https://github.com/VaibhavCodeClub/learn/blob/master/CODE_OF_CONDUCT.md) which we ask you to follow in all your interactions with the project.
+Please note that we have a [Code of Conduct](https://github.com/EkaAI-Tech/learn/blob/master/CODE_OF_CONDUCT.md) which we ask you to follow in all your interactions with the project.
 
 ## Need some help regarding the basics? 🤔
 
-You can refer to the following articles on the basics of Git and GitHub, and also contact the Project Mentors if you are stuck:
+You can refer to the following articles on the basics of Git and GitHub if you are getting started:
 
 - [Forking a Repo](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
 - [Cloning a Repo](https://help.github.com/en/desktop/contributing-to-projects/creating-an-issue-or-pull-request)
@@ -108,39 +104,33 @@ For inquiries, you can reach out to:
 
 ## Tech Stack Used
 
-- Dart
-- C++
-- CMake
-- Swift
-- HTML
-- C
-- Flutter
+- **Framework & Language:** Flutter `3.19.0` & Dart `3.3.0`
+- **State & Storage:** `flutter_bloc`, `provider`, `shared_preferences`, `adaptive_theme`
+- **Localization:** `easy_localization` (`assets/lang/{en,ar,fr,es}.json`)
+- **Media & UI:** `flutter_tts`, `just_audio`, `flutter_svg`, `flutter_card_swiper`, `google_fonts`, `font_awesome_flutter`
 
 ## How to Set Up on a Local System
 
-1. *Open GitHub Desktop:*
-   - Launch GitHub Desktop and log in to your GitHub account if you haven't already.
+1. *Clone the Repository:*
+   ```bash
+   git clone https://github.com/EkaAI-Tech/learn.git
+   cd learn
+   ```
 
-2. *Clone the Repository:*
-   - If you haven't cloned the repository yet, click on the "File" menu and select "Clone Repository."
-   - Choose the repository from the list of repositories on GitHub and clone it to your local machine.
+2. *Install Flutter `3.19.0` (FVM recommended — see [SETUP.md](SETUP.md)):*
+   ```bash
+   fvm install 3.19.0
+   fvm use 3.19.0
+   ```
 
-3. *Download Flutter:*
-   - Ensure you have Flutter installed. If not, follow the instructions on [Flutter.dev](https://flutter.dev) to get it installed on your machine.
+3. *Fetch Dependencies:*
+   ```bash
+   fvm flutter pub get
+   ```
 
-4. *Navigate to the Project Directory:*
-   - Use the terminal to navigate to the project directory.
-
-5. *Fetch Dependencies:*
-   - Run the following command to fetch the dependencies:
-     bash
-     flutter pub get
-     
-
-6. *Run the App:*
-   - Once the dependencies are fetched, run the app on your preferred device using:
-     bash
-     flutter run
-     
+4. *Run the App:*
+   ```bash
+   fvm flutter run
+   ```
 
 That's it! The app should now be running on your device/emulator.

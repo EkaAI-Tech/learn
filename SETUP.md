@@ -44,7 +44,7 @@ dart pub global activate fvm
 
 ```bash
 # Clone the repository
-git clone https://github.com/VaibhavCodeClub/learn
+git clone https://github.com/EkaAI-Tech/learn.git
 cd learn
 
 # Install Flutter 3.19.0
@@ -120,7 +120,7 @@ Tools • Dart 3.3.0 • DevTools 2.31.1
 
 ```bash
 # Clone the repository
-git clone https://github.com/VaibhavCodeClub/learn
+git clone https://github.com/EkaAI-Tech/learn.git
 cd learn
 
 # Install dependencies
@@ -146,7 +146,7 @@ fvm flutter --version
 
 ### Issue: "Gradle build failed" (Android)
 
-**Solution:** 
+**Solution:**
 1. Make sure you have Android Studio installed
 2. Accept Android licenses:
 ```bash
@@ -170,25 +170,28 @@ cd ..
 # Clean the project
 flutter clean
 
-# Remove pubspec.lock
-rm pubspec.lock
-
 # Get dependencies again
 flutter pub get
 ```
 
 ## Verifying Your Setup
 
-Run Flutter doctor to check your setup:
+Run Flutter doctor and static analysis to verify your setup:
 ```bash
 flutter doctor -v
+flutter analyze
 ```
 
 All checks should pass (✓) except for platforms you're not targeting (e.g., iOS on Windows).
 
 ## Building the App
 
-### Android APK
+### Android Split APKs
+```bash
+flutter build apk --release --split-per-abi
+```
+
+### Android Universal APK
 ```bash
 flutter build apk --release
 ```
@@ -213,7 +216,7 @@ flutter build ios --release
 
 If you encounter any issues:
 1. Check the [Flutter documentation](https://docs.flutter.dev/)
-2. Visit our [Issues page](https://github.com/VaibhavCodeClub/learn/issues)
+2. Visit our [Issues page](https://github.com/EkaAI-Tech/learn/issues)
 3. Create a new issue with details about your problem
 
 ## Contributing

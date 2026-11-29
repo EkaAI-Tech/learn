@@ -4,19 +4,24 @@
 
 <div align="center">
   <a href="https://apt.izzysoft.de/packages/vdrs.sappu.lafk.learn"><img src='readme/IzzyOnDroid.png' height='45'/></a>
-  <a href="https://github.com/VaibhavCodeClub/learn/releases"><img src='readme/GitHub.png' height='45'/></a>
+  <a href="https://github.com/EkaAI-Tech/learn/releases"><img src='readme/GitHub.png' height='45'/></a>
   <a href='https://indusapp.store/yb8ybhhm'><img src='readme/IndusAppstore.png' height='45'/></a>
 </div>
 <br>
 
-<strong>Learn</strong>, a simple learning app built using Flutter for kids. This app is designed to provide an engaging learning experience for children, covering a wide range of topics including :
+<strong>Learn</strong> is an open-source, offline-first Flutter learning app for children. It provides an interactive, ad-free learning experience with text-to-speech pronunciation, sound effects, quizzes and multi-language support:
 
-- A-Z Alphabets with examples and pronunciation.
-- Animals and their pronunciation along with their voices.
-- Body parts and their pronunciation with Short information on various topics.
-- Available in English, العربية (Arabic, right-to-left), Français and Español – switch language from any page.
+### Features
 
-More exciting features are planned for future updates, such as birds and their voices, information on the solar system, knowledge of shapes, and much more!
+- **A–Z Alphabets:** Letters with illustrated examples, pronunciation.
+- **Numbers:** Numbers `0–9` with spoken words.
+- **Animals & Birds:** Real animal/bird sounds alongside pronunciation.
+- **Body Parts, Occupations & Solar System:** Interactive cards with descriptions and pronunciation.
+- **Colours, Flowers, Fruits & Vegetables, Seasons:** Illustrated exploration modules with audio pronunciation.
+- **Shapes & General Quiz:** Interactive shape-matching game and visual counting/sequence quizzes.
+- **Drawing Board & Favorites:** Freehand kids drawing canvas (colours & eraser).
+- **Multi-language & RTL Support:** Available in **English**, **العربية (Arabic)**, **Français (French)** and **Español (Spanish)** switchable from any screen with localized text-to-speech.
+- **Light & Dark Theme:** Adaptive light and dark mode support.
 
 ## 🏆 Featured in:
 
@@ -44,11 +49,11 @@ More exciting features are planned for future updates, such as birds and their v
 
 ## Table of Contents
 
+- [Features](#features)
 - [Code of Conduct](#code-of-conduct)
 - [Contributing Guidelines](#contributing-guidelines)
 - [Getting Started](#getting-started)
-  - [Clone the Git Repository](#clone-the-git-repository)
-  - [Run the Flutter Project](#run-the-flutter-project)
+- [Translations](#translations)
 - [Screenshots](#screenshots)
 - [License](#license)
 
@@ -58,17 +63,17 @@ Please note that this project is released with a [Contributor Code of Conduct](C
 
 ## Contributing Guidelines
 
-We believe in the power of collaboration. If you have ideas to improve College.ai, feel free to contribute! Check out our [Contribution Guidelines](CONTRIBUTING.md) to get started.
+We believe in the power of collaboration. If you have ideas to improve **Learn**, feel free to contribute! Check out our [Contribution Guidelines](CONTRIBUTING.md) and [Setup Guide](SETUP.md) to get started.
 
+## Getting Started
 
-### Getting Started
-
-To get started with the **Learn** app, follow these simple steps :
+To get started with the **Learn** app locally, follow these steps:
 
 ### Clone the Git Repository
 
 ```bash
-git clone https://github.com/VaibhavCodeClub/learn
+git clone https://github.com/EkaAI-Tech/learn.git
+cd learn
 ```
 
 ### Flutter Version Setup
@@ -92,9 +97,8 @@ choco install fvm
 dart pub global activate fvm
 ```
 
-2. Install and use Flutter 3.19.0:
+2. Install and run with Flutter 3.19.0:
 ```bash
-cd learn
 fvm install 3.19.0
 fvm use 3.19.0
 ```
@@ -107,37 +111,24 @@ fvm flutter run
 
 #### Option 2: Manual Flutter Installation
 
-If you prefer not to use FVM, install Flutter 3.19.0 manually:
+If you prefer not to use FVM, install Flutter 3.19.0 manually from the [Flutter SDK Archive](https://docs.flutter.dev/release/archive), add it to your `PATH` and verify:
 
-1. Download Flutter 3.19.0 from the [Flutter SDK Archive](https://docs.flutter.dev/release/archive)
-2. Extract and add to your PATH
-3. Verify the version:
 ```bash
 flutter --version
 # Should show: Flutter 3.19.0 • Dart 3.3.0
-```
-
-### Run the Flutter Project
-
-Please ensure you have Flutter installed. If not, you can follow the instructions on [Flutter.dev](https://flutter.dev/) to get it installed on your machine.
-
-Navigate to the project directory using the terminal.
-
-Run the following command to fetch the dependencies:
-```bash
 flutter pub get
-# Or if using FVM:
-fvm flutter pub get
-```
-Once the dependencies are fetched, run the app on your preferred device using :
-```bash
 flutter run
-# Or if using FVM:
-fvm flutter run
 ```
-That's it! The app should now be running on your device/emulator.
 
-### Translations
+### Building Release APKs
+
+To build split-per-ABI release APKs:
+
+```bash
+flutter build apk --release --split-per-abi
+```
+
+## Translations
 
 All texts are in `assets/lang/<code>.json` (`en`, `ar`, `fr`, `es`) and are read with
 [easy_localization](https://pub.dev/packages/easy_localization) (`'key'.tr()`).
@@ -146,12 +137,12 @@ Learning content keeps its English name in `lib/utils/constants.dart`; its trans
 To add a language: copy `en.json`, translate it, add the locale to `AppLang.supported` in
 `lib/utils/localization.dart` and to `CFBundleLocalizations` in `ios/Runner/Info.plist`.
 
-### Screenshots
+## Screenshots
 
 <img src='readme/one.png' width='200'/> <img src='readme/two.png' width='200'/> <img src='readme/three.png' width='200'/> <img src='readme/four.png' width='200'/><img src='readme/five.png' width='200'/> <img src='readme/six.png' width='200'/>
 
 
-**Note:** If you encounter any issues or have suggestions for improvement, please feel free to [create an issue](https://github.com/VaibhavCodeClub/learn/issues/new/choose) on our GitHub repository. We appreciate your feedback!
+**Note:** If you encounter any issues or have suggestions for improvement, please feel free to [create an issue](https://github.com/EkaAI-Tech/learn/issues/new/choose) on our GitHub repository. We appreciate your feedback!
 
 ## License
 
@@ -162,7 +153,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <div align = "center">
  <h3>Thank you for contributing to our repository</h3>
 
-![Contributors](https://contrib.rocks/image?repo=VaibhavCodeClub/learn)
+![Contributors](https://contrib.rocks/image?repo=EkaAI-Tech/learn)
 
 
 </div>
@@ -178,27 +169,27 @@ Don't forget to star ⭐ the repository if you find it useful!
 ![visitors](https://hits.sh/github.com/sapatevaibhav.learn/hits.svg)
 [![IzzyOnDroid](https://img.shields.io/endpoint?url=https://apt.izzysoft.de/fdroid/api/v1/shield/vdrs.sappu.lafk.learn)](https://apt.izzysoft.de/packages/vdrs.sappu.lafk.learn) &nbsp;
 [![made-with-flutter](https://img.shields.io/badge/Made%20with-Flutter-1f425f.svg)](https://flutter.dev/) &nbsp;
-![Release](https://img.shields.io/github/v/release/VaibhavCodeClub/learn) &nbsp; ![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.svg?v=103)
+![Release](https://img.shields.io/github/v/release/EkaAI-Tech/learn) &nbsp; ![Open Source Love](https://badges.frapsoft.com/os/v2/open-source.svg?v=103)
 &nbsp;
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-green.svg) &nbsp;
-<a href="https://github.com/VaibhavCodeClub/learn"><img src="https://sloc.xyz/github/VaibhavCodeClub/learn" alt="Lines of Code"/></a>
+<a href="https://github.com/EkaAI-Tech/learn"><img src="https://sloc.xyz/github/EkaAI-Tech/learn" alt="Lines of Code"/></a>
 &nbsp;
-<a href="https://github.com/VaibhavCodeClub/learn/stargazers"><img src="https://img.shields.io/github/stars/VaibhavCodeClub/learn" alt="Stars Badge"/></a>
-&nbsp;<a href="https://github.com/VaibhavCodeClub/learn/network/members"><img src="https://img.shields.io/github/forks/VaibhavCodeClub/learn" alt="Forks Badge"/></a>
+<a href="https://github.com/EkaAI-Tech/learn/stargazers"><img src="https://img.shields.io/github/stars/EkaAI-Tech/learn" alt="Stars Badge"/></a>
+&nbsp;<a href="https://github.com/EkaAI-Tech/learn/network/members"><img src="https://img.shields.io/github/forks/EkaAI-Tech/learn" alt="Forks Badge"/></a>
 &nbsp; <br>
-![GitHub contributors](https://img.shields.io/github/contributors/VaibhavCodeClub/learn?color=blue)
+![GitHub contributors](https://img.shields.io/github/contributors/EkaAI-Tech/learn?color=blue)
 &nbsp;
-![GitHub last commit](https://img.shields.io/github/last-commit/VaibhavCodeClub/learn?color=red&style=plastic)
+![GitHub last commit](https://img.shields.io/github/last-commit/EkaAI-Tech/learn?color=red&style=plastic)
 &nbsp;
-![Repo. Size](https://img.shields.io/github/repo-size/VaibhavCodeClub/learn?color=white)
+![Repo. Size](https://img.shields.io/github/repo-size/EkaAI-Tech/learn?color=white)
 &nbsp;
-<a href="https://github.com/VaibhavCodeClub/learn/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?v=103"></a>
+<a href="https://github.com/EkaAI-Tech/learn/blob/master/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg?v=103"></a>
 &nbsp;
-<a href="https://github.com/VaibhavCodeClub/learn/issues"><img src="https://img.shields.io/github/issues/VaibhavCodeClub/learn?color=0059b3"></a>
+<a href="https://github.com/EkaAI-Tech/learn/issues"><img src="https://img.shields.io/github/issues/EkaAI-Tech/learn?color=0059b3"></a>
 &nbsp;
-<a href="https://github.com/VaibhavCodeClub/learn/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed-raw/VaibhavCodeClub/learn?color=yellow"></a>
+<a href="https://github.com/EkaAI-Tech/learn/issues?q=is%3Aissue+is%3Aclosed"><img src="https://img.shields.io/github/issues-closed-raw/EkaAI-Tech/learn?color=yellow"></a>
 &nbsp;
-<a href="https://github.com/VaibhavCodeClub/learn/pulls"><img src="https://img.shields.io/github/issues-pr/VaibhavCodeClub/learn?color=brightgreen"></a>
+<a href="https://github.com/EkaAI-Tech/learn/pulls"><img src="https://img.shields.io/github/issues-pr/EkaAI-Tech/learn?color=brightgreen"></a>
 &nbsp;
-<a href="https://github.com/VaibhavCodeClub/learn/pulls?q=is%3Apr+is%3Aclosed"><img src="https://img.shields.io/github/issues-pr-closed-raw/VaibhavCodeClub/learn?color=0059b3"></a>
+<a href="https://github.com/EkaAI-Tech/learn/pulls?q=is%3Apr+is%3Aclosed"><img src="https://img.shields.io/github/issues-pr-closed-raw/EkaAI-Tech/learn?color=0059b3"></a>
 &nbsp;

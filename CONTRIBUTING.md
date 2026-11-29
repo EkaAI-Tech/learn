@@ -1,10 +1,10 @@
 # **Contributing Guidelines** 📄
 
 This documentation contains a set of guidelines to help you during the contribution process.
-We are happy to welcome all the contributions from anyone willing to improve/add new scripts to this project.
+We welcome contributions from anyone looking to improve features, fix bugs add translations or enhance documentation.
 Thank you for helping out and remember, **no contribution is too small.**
 <br>
-Please note we have a [code of conduct](CODE_OF_CONDUCT.md)  please follow it in all your interactions with the project.
+Please note we have a [code of conduct](CODE_OF_CONDUCT.md); please follow it in all your interactions with the project.
 
 <br>
 
@@ -30,8 +30,7 @@ For detailed setup instructions, see [SETUP.md](SETUP.md).
 ## **Need some help regarding the basics?🤔**
 
 
-You can refer to the following articles on basics of Git and Github and also contact the Project Mentors,
-in case you are stuck:
+You can refer to the following articles on the basics of Git and GitHub if you are getting started:
 
 - [Forking a Repo](https://help.github.com/en/github/getting-started-with-github/fork-a-repo)
 - [Cloning a Repo](https://help.github.com/en/desktop/contributing-to-projects/creating-an-issue-or-pull-request)
@@ -87,12 +86,12 @@ in case you are stuck:
 
 ## **Pull Request Process 🚀**
 
-1. Ensure that you have self reviewed your code 😀
-2. Make sure you have added the proper description for the functionality of the code
-3. I have commented my code, particularly in hard-to-understand areas.
-4. Add screenshot it help in review.
-5. Submit your PR by giving the necesarry information in PR template and hang tight we will review it really soon 🚀
+1. Ensure that you have self-reviewed your code and `flutter analyze` reports no issues 😀
+2. Make sure you have added a clear description for the functionality of your changes
+3. Comment your code, particularly in hard-to-understand areas
+4. Add screenshots or screen recordings for UI changes to help with review
+5. Fill out the PR template (`.github/PULL_REQUEST_TEMPLATE.md`) and submit your PR, we will review it soon 🚀
 
 <br>
 
-# **Thank you for contributing💗** 
+# **Thank you for contributing💗**
