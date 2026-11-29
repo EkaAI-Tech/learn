@@ -57,10 +57,6 @@ class AppLang {
     }
   }
 
-  /// Voice for the A-Z section: Arabic has its own alphabet, the other
-  /// languages keep the English A-Z cards, so they are read in English.
-  static String get alphabetTtsLanguage => isArabic ? 'ar-SA' : 'en-IN';
-
   /// Changes the app language without leaving the current page.
   static Future<void> setLanguage(BuildContext context, Locale locale) async {
     code = locale.languageCode;
