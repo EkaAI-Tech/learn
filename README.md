@@ -15,6 +15,7 @@
 
 - **A–Z Alphabets:** Letters with illustrated examples, pronunciation.
 - **Numbers:** Numbers `0–9` with spoken words.
+- **Clock:** Learn to read an analogue clock, then practise with a quiz and a set-the-clock game (3 levels).
 - **Animals & Birds:** Real animal/bird sounds alongside pronunciation.
 - **Body Parts, Occupations & Solar System:** Interactive cards with descriptions and pronunciation.
 - **Colours, Flowers, Fruits & Vegetables, Seasons:** Illustrated exploration modules with audio pronunciation.
