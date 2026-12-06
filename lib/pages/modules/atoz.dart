@@ -129,7 +129,7 @@ class _PopupDialogState extends State<_PopupDialog> {
 
   Future<void> _speakDescription() async {
     final currentItem = widget.items[currentIndex];
-    await flutterTts.setLanguage(AppLang.alphabetTtsLanguage);
+    await flutterTts.setLanguage(AppLang.ttsLanguage);
     await flutterTts.speak(currentItem.speakAs ?? currentItem.title);
     await flutterTts.speak(currentItem.description);
   }
@@ -183,9 +183,9 @@ class _PopupDialogState extends State<_PopupDialog> {
                   ),
                   const SizedBox(height: ConstantDimensions.heightMedium),
                   GestureDetector(
-                    onTap: () {
-                      flutterTts.setLanguage(AppLang.alphabetTtsLanguage);
-                      flutterTts.speak(currentItem.description);
+                    onTap: () async {
+                      await flutterTts.setLanguage(AppLang.ttsLanguage);
+                      await flutterTts.speak(currentItem.description);
                     },
                     child: SvgPicture.asset(
                       currentItem.iconAsset,
@@ -236,10 +236,8 @@ class AtoZ extends StatefulWidget {
 class _AtoZState extends State<AtoZ> {
   bool isTimerEnabled = false;
 
-  /// Arabic has its own alphabet; the other languages use the A-Z cards.
-  List<ItemData> get items => AppLang.isArabic
-      ? AppConstants.arabicAlphabetItems
-      : AppConstants.alphabetItems;
+  /// Each language has its own alphabet cards.
+  List<ItemData> get items => AppConstants.alphabetFor(AppLang.code);
 
   @override
   Widget build(BuildContext context) {

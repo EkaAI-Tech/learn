@@ -133,7 +133,9 @@ flutter build apk --release --split-per-abi
 
 All texts are in `assets/lang/<code>.json` (`en`, `ar`, `fr`, `es`) and are read with
 [easy_localization](https://pub.dev/packages/easy_localization) (`'key'.tr()`).
-Learning content keeps its English name in `lib/utils/constants.dart`; its translation is under
+The A-Z section has its own cards for each language (`AppConstants.alphabetFor`): Arabic letters,
+French A-Z and Spanish A-Z with Ñ, each with words and pictures in that language.
+Other learning content keeps its English name in `lib/utils/constants.dart`; its translation is under
 `words.<group>.<English name>` and `descriptions.<group>.<English name>` in each language file.
 To add a language: copy `en.json`, translate it, add the locale to `AppLang.supported` in
 `lib/utils/localization.dart` and to `CFBundleLocalizations` in `ios/Runner/Info.plist`.
