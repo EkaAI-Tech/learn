@@ -183,9 +183,9 @@ class _PopupDialogState extends State<_PopupDialog> {
                   ),
                   const SizedBox(height: ConstantDimensions.heightMedium),
                   GestureDetector(
-                    onTap: () {
-                      flutterTts.setLanguage(AppLang.ttsLanguage);
-                      flutterTts.speak(currentItem.description);
+                    onTap: () async {
+                      await flutterTts.setLanguage(AppLang.ttsLanguage);
+                      await flutterTts.speak(currentItem.description);
                     },
                     child: SvgPicture.asset(
                       currentItem.iconAsset,
